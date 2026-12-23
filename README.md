@@ -5,7 +5,7 @@ React / Next.js学習のポートフォリオ4作目として作成しました�
 
 ## 公開URL
 
-（公開後に追記）
+https://next-corporate-site-three.vercel.app/
 
 ## 機能
 
