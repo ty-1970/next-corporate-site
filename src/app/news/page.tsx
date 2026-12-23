@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function NewsPage() {
   return (
-    <main>
+    <main className="container">
       <h1>お知らせ</h1>
       <ul>
         {newsItems.map((item) => (

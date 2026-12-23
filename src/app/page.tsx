@@ -1,9 +1,14 @@
+import mainVisual from "@/assets/main-visual.webp"
 import Link from "next/link"
 
 export default function Home() {
   return (
     <div className="container">
-      <section className="hero">
+      <section className="hero"
+        style={{
+          backgroundImage: `linear-gradient(rgba(8, 47, 73, 0.45), rgba(8, 47, 73, 0.25)), url(${mainVisual.src})`,
+        }}
+      >
         <h1>伝わるホームページを、つくります。</h1>
         <p>
           あおぞら制作は、ホームページ制作と運用サポートを行うWeb制作会社です。
