@@ -96,3 +96,19 @@ a {
   border-radius: 12px;
   padding: 20px;
 }
+
+
+form label { display: block; margin: 16px 0; font-weight: bold; }
+form input, form textarea {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: normal;
+}
+.form-error { color: #b91c1c; font-weight: bold; }
+.form-actions { display: flex; gap: 12px; margin-top: 20px; }
+.form-actions button { font: inherit; cursor: pointer; }
