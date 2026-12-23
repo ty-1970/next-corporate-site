@@ -1,3 +1,5 @@
+import Image from "next/image"
+import president from "@/assets/president.webp"
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
@@ -22,6 +24,10 @@ export default function AboutPage() {
         </tbody>
       </table>
       <h2>代表メッセージ</h2>
+      <div className="president">
+        <Image src={president} alt="代表取締役" width={320} />
+        <p>代表取締役　青空 太郎</p>
+      </div>
       <p>
         ホームページは、作って終わりではありません。公開したあとも育てていけるよう、
         制作から運用まで伴走します。

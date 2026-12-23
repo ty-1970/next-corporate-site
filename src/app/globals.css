@@ -4,69 +4,115 @@
 
 body {
   margin: 0;
-  font-family: sans-serif;
-  color: #1f2937;
-  line-height: 1.7;
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  color: #1e293b;
+  line-height: 1.8;
+  background: #ffffff;
 }
 
 a {
+  color: #0284c7;
+}
+
+a:hover {
   color: #0369a1;
 }
 
 .site-header {
+  position: sticky;
+  top: 0;
+  background: rgba(255, 255, 255, 0.95);
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 16px 24px;
-  border-bottom: 1px solid #e5e7eb;
+  padding: 16px 32px;
+  border-bottom: 1px solid #e0f2fe;
 }
 
 .site-header nav {
   display: flex;
-  gap: 20px;
+  gap: 24px;
+  flex-wrap: wrap;
 }
 
 .site-header a {
   text-decoration: none;
-  color: inherit;
+  color: #334155;
+  font-weight: bold;
+}
+
+.site-header a:hover {
+  color: #0284c7;
 }
 
 .logo {
-  font-weight: bold;
-  font-size: 20px;
+  font-size: 22px;
+  color: #0369a1 !important;
+  letter-spacing: 0.05em;
 }
 
 .container {
   max-width: 960px;
   margin: 0 auto;
-  padding: 40px 24px;
+  padding: 48px 24px 72px;
+}
+
+.container h1 {
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+
+.container h2 {
+  font-size: 24px;
+  margin-top: 40px;
 }
 
 .hero {
-  padding: 60px 0;
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  border-radius: 20px;
+  padding: 96px 48px;
+  margin-bottom: 24px;
+  text-shadow: 0 2px 12px rgba(8, 47, 73, 0.8);
 }
 
 .hero h1 {
-  font-size: 36px;
+  font-size: 40px;
+  line-height: 1.4;
+  margin: 0 0 16px;
+}
+
+.hero p {
+  margin: 0 0 28px;
+}
+
+.hero .button {
+  background: #ffffff;
+  color: #0369a1;
+}
+
+.hero .button:hover {
+  background: #e0f2fe;
 }
 
 .button {
   display: inline-block;
-  background: #0369a1;
-  color: #fff;
-  padding: 12px 24px;
-  border-radius: 8px;
+  background: #0284c7;
+  color: #ffffff;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 999px;
   text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
 }
 
-.site-footer {
-  padding: 24px;
-  border-top: 1px solid #e5e7eb;
-  text-align: center;
-  color: #6b7280;
+.button:hover {
+  background: #0369a1;
+  color: #ffffff;
 }
 
-/* 下層ページ */
 .company-table {
   width: 100%;
   border-collapse: collapse;
@@ -74,13 +120,13 @@ a {
 }
 
 .company-table th, .company-table td {
-  border: 1px solid #e5e7eb;
+  border: 1px solid #e0f2fe;
   padding: 12px 16px;
   text-align: left;
 }
 
 .company-table th {
-  background: #f8fafc;
+  background: #f0f9ff;
   width: 160px;
 }
 
@@ -92,23 +138,116 @@ a {
 }
 
 .service-card {
-  border: 1px solid #e5e7eb;
-  border-radius: 12px;
-  padding: 20px;
+  border: 1px solid #e0f2fe;
+  border-radius: 16px;
+  padding: 24px;
+  background: #f8fcff;
 }
 
+.service-card h2 {
+  margin-top: 0;
+  font-size: 20px;
+  color: #0369a1;
+}
 
-form label { display: block; margin: 16px 0; font-weight: bold; }
+main ul {
+  list-style: none;
+  padding: 0;
+}
+
+main li {
+  border-bottom: 1px solid #e0f2fe;
+  padding: 16px 4px;
+}
+
+main li a {
+  text-decoration: none;
+  font-weight: bold;
+}
+
+form label {
+  display: block;
+  margin: 16px 0;
+  font-weight: bold;
+}
+
 form input, form textarea {
   display: block;
   width: 100%;
   margin-top: 6px;
   padding: 10px 12px;
-  border: 1px solid #d1d5db;
+  border: 1px solid #bae6fd;
   border-radius: 8px;
   font: inherit;
   font-weight: normal;
 }
-.form-error { color: #b91c1c; font-weight: bold; }
-.form-actions { display: flex; gap: 12px; margin-top: 20px; }
-.form-actions button { font: inherit; cursor: pointer; }
+
+form input:focus, form textarea:focus {
+  outline: 2px solid #38bdf8;
+  border-color: transparent;
+}
+
+.form-error {
+  color: #b91c1c;
+  font-weight: bold;
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+  align-items: center;
+}
+
+.form-actions button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.site-footer {
+  padding: 32px 24px;
+  background: #082f49;
+  color: #bae6fd;
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .site-header {
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .site-header nav {
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .hero {
+    padding: 48px 24px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .company-table th {
+    width: 110px;
+  }
+}
+
+
+.president {
+  text-align: center;
+  margin: 24px 0;
+}
+
+.president img {
+  border-radius: 16px;
+  height: auto;
+}
+
+.president p {
+  font-weight: bold;
+  color: #0369a1;
+}
