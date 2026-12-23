@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# あおぞら制作 コーポレートサイト
 
-## Getting Started
+架空のWeb制作会社「あおぞら制作」のコーポレートサイトです。
+React / Next.js学習のポートフォリオ4作目として作成しました。
 
-First, run the development server:
+## 公開URL
+
+（公開後に追記）
+
+## 機能
+
+- トップページ（メインヴィジュアル、サービス・お知らせへの導線）
+- 会社概要、サービス一覧
+- お知らせ一覧・詳細（データファイルから自動生成、存在しないIDは404）
+- お問い合わせフォーム（入力 → 確認 → 完了、入力チェック付き。実際の送信はしません）
+
+## 使用技術
+
+- Next.js（App Router）
+- React / TypeScript
+- 素のCSS（レスポンシブ対応）
+
+## 工夫した点
+
+- フォルダ構成がそのままURLになるApp Routerで、ページを分割
+- ページごとに `metadata` でタイトルと説明文を設定し、SEOを意識
+- お知らせは型付きデータ配列で管理し、一覧と詳細を自動生成
+- フォーム部分だけをクライアントコンポーネントに分け、サーバー／クライアントの境界を意識
+- 設計書（docs/design.md）とIssue・Pull Requestによる開発記録
+
+## ローカルでの起動
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 今後の改善
+- お知らせのカテゴリ分け
+- お問い合わせの実送信（メール送信サービス連携）
+- 画像最適化の活用
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
